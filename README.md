@@ -1,8 +1,8 @@
 # EMBER CLASH — a two-player fighting game
 
-[![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/golden-tapir-28/best-two-player-fighting-game-20261129-1200-v2/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/golden-tapir-28/best-two-player-fighting-game-20261129-1200-v2/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/golden-tapir-28/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/golden-tapir-28/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 An original two-player fighting game built for the [make.fun bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200): **EMBER**, the Crimson Brawler, against **GALE**, the Storm Dancer, on a torch-lit stone platform at dusk. First to two rounds takes the crown. It runs entirely from static files in a desktop browser — no network, no build step.
 
